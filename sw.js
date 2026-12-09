@@ -1,6 +1,6 @@
 // LiftLog offline helper. Caches the app so it opens with no signal.
 // Your workout data is NOT here: it lives in the phone's IndexedDB and is never touched by updates.
-const CACHE = "liftlog-v1";
+const CACHE = "liftlog-v2";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
